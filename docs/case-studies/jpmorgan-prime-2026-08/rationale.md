@@ -4,7 +4,7 @@
 **Prepared by:** Narasimha Mungi, 30 September 2026
 
 > Independent illustration built from public filings with [fund-credit-lab](../../../README.md). **Not a credit
-> rating**, not a Fitch product, and not the methodology of any rating agency. Assessments use this project's own
+> rating**, and not the product or methodology of any rating agency. Assessments use this project's own
 > scale (Strong / Adequate / Weak). Each figure is followed by a code in brackets for the file it comes from; the
 > codes are listed at the end.
 

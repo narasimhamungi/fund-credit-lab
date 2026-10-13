@@ -12,5 +12,5 @@ A worked example of taking the tool's output to a committee-style recommendation
 Data: SEC Form N-MFP, report date 31 Aug 2026. Extract: `fund-credit-lab case --series S000002969 --peer S000004283`,
 output in [`outputs/2026-08/case_S000002969/`](../../../outputs/2026-08/case_S000002969/).
 
-> Independent illustration from public filings. Not a credit rating, not a Fitch product, and not the methodology of
-> any rating agency.
+> Independent illustration from public filings. Not a credit rating, and not the product or
+> methodology of any rating agency.

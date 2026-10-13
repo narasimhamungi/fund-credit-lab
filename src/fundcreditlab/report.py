@@ -1,7 +1,7 @@
 """Render a credit-profile memo in markdown from computed metrics.
 
 This is an independent analytical illustration built from public filings. It is not
-a credit rating, not a Fitch product, and does not apply any agency's methodology.
+a credit rating and does not apply any rating agency's methodology.
 """
 from __future__ import annotations
 
