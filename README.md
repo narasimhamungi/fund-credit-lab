@@ -1,6 +1,6 @@
 # Money market fund credit analytics
 
-![CI](https://github.com/narasimhamungi/fund-credit-lab/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/narasimhamungi/money-market-fund-credit/actions/workflows/ci.yml/badge.svg)
 
 Credit-profile analytics for US money market funds, built from the SEC's public Form N-MFP data. For each fund it computes maturity and liquidity headroom against Rule 2a-7 limits, credit concentration by legal entity, repo counterparty exposure, rating coverage by agency and a liquidity stress, then writes a short credit-profile memo.
 
